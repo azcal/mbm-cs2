@@ -15185,3 +15185,13 @@ id,match_id,begin_at,map_name,number,winner_clan_score,loser_clan_score,winner_c
 194093,134431,2026-12-01T10:37:58.000+00:00,de_ancient,3,13.0,1.0,100 Thieves,FlyQuest,finished
 194094,134431,2026-12-01T09:26:40.000+00:00,de_dust2,2,13.0,10.0,FlyQuest,100 Thieves,finished
 194095,134431,2026-12-01T08:26:10.000+00:00,de_cache,1,13.0,5.0,100 Thieves,FlyQuest,finished
+194097,134432,2026-12-02T08:19:02.000+00:00,de_mirage,2,13.0,9.0,FUT ESPORTS,MOUZ,finished
+194109,134436,2026-12-02T08:13:47.000+00:00,de_mirage,2,13.0,11.0,Team Spirit,Astralis,finished
+194110,134436,2026-12-02T07:18:44.000+00:00,de_ancient,1,13.0,4.0,Team Spirit,Astralis,finished
+194098,134432,2026-12-02T07:16:48.000+00:00,de_ancient,1,13.0,5.0,FUT ESPORTS,MOUZ,finished
+194114,134438,2026-12-02T06:17:16.000+00:00,de_nuke,3,13.0,6.0,Team Falcons,100 Thieves,finished
+194111,134437,2026-12-02T06:14:42.000+00:00,de_dust2,3,13.0,8.0,Nemiga Gaming,BB TEAM,finished
+194112,134437,2026-12-02T05:12:32.000+00:00,de_nuke,2,13.0,5.0,Nemiga Gaming,BB TEAM,finished
+194115,134438,2026-12-02T05:05:48.000+00:00,de_mirage,2,13.0,11.0,100 Thieves,Team Falcons,finished
+194116,134438,2026-12-02T04:08:05.000+00:00,de_cache,1,13.0,4.0,Team Falcons,100 Thieves,finished
+194113,134437,2026-12-02T04:05:23.000+00:00,de_inferno,1,13.0,6.0,BB TEAM,Nemiga Gaming,finished
