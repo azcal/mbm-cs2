@@ -15204,3 +15204,20 @@ id,match_id,begin_at,map_name,number,winner_clan_score,loser_clan_score,winner_c
 194100,134433,2026-12-02T10:31:04.000+00:00,de_dust2,2,13.0,7.0,G2 Esports,Team Vitality,finished
 194101,134433,2026-12-02T09:32:59.000+00:00,de_mirage,1,13.0,5.0,Team Vitality,G2 Esports,finished
 194119,134439,2026-12-02T09:28:30.000+00:00,de_ancient,1,16.0,13.0,Natus Vincere,Legacy,finished
+194135,134445,2026-12-03T13:49:34.000+00:00,de_mirage,3,,,,,finished
+194136,134445,2026-12-03T12:36:13.000+00:00,de_inferno,2,13.0,10.0,FURIA,NAVI,finished
+194121,134440,2026-12-03T12:09:05.000+00:00,de_dust2,2,16.0,13.0,Team Vitality,Astralis,finished
+194137,134445,2026-12-03T11:25:24.000+00:00,de_ancient,1,13.0,11.0,NAVI,FURIA,finished
+194122,134440,2026-12-03T10:46:55.000+00:00,de_cache,1,16.0,13.0,Team Vitality,Astralis,finished
+194139,134446,2026-12-03T09:49:11.000+00:00,de_anubis,2,16.0,14.0,1W,Team Falcons,finished
+194129,134443,2026-12-03T09:30:59.000+00:00,de_ancient,3,13.0,1.0,100 Thieves,FlyQuest,finished
+194140,134446,2026-12-03T08:35:53.000+00:00,de_mirage,1,13.0,11.0,1W,Team Falcons,finished
+194130,134443,2026-12-03T08:26:43.000+00:00,de_nuke,2,13.0,9.0,BB TEAM,Legacy,finished
+194142,134447,2026-12-03T07:28:54.000+00:00,de_mirage,2,13.0,6.0,FUT ESPORTS,G2 Esports,finished
+194131,134443,2026-12-03T07:18:46.000+00:00,de_cache,1,13.0,11.0,Legacy,BB TEAM,finished
+194143,134447,2026-12-03T06:32:35.000+00:00,de_dust2,1,13.0,4.0,FUT ESPORTS,G2 Esports,finished
+194123,134441,2026-12-03T06:10:43.000+00:00,de_inferno,3,13.0,6.0,MOUZ,100 Thieves,finished
+194124,134441,2026-12-03T05:11:46.000+00:00,de_mirage,2,13.0,5.0,100 Thieves,MOUZ,finished
+194132,134444,2026-12-03T05:07:08.000+00:00,de_nuke,2,16.0,12.0,Team Spirit,Nemiga Gaming,finished
+194125,134441,2026-12-03T04:03:32.000+00:00,de_dust2,1,13.0,9.0,MOUZ,100 Thieves,finished
+194133,134444,2026-12-03T04:01:50.000+00:00,de_cache,1,13.0,8.0,Team Spirit,Nemiga Gaming,finished
