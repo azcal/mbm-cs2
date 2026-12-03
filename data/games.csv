@@ -15221,3 +15221,6 @@ id,match_id,begin_at,map_name,number,winner_clan_score,loser_clan_score,winner_c
 194132,134444,2026-12-03T05:07:08.000+00:00,de_nuke,2,16.0,12.0,Team Spirit,Nemiga Gaming,finished
 194125,134441,2026-12-03T04:03:32.000+00:00,de_dust2,1,13.0,9.0,MOUZ,100 Thieves,finished
 194133,134444,2026-12-03T04:01:50.000+00:00,de_cache,1,13.0,8.0,Team Spirit,Nemiga Gaming,finished
+194126,134442,2026-12-03T16:00:21.000+00:00,de_nuke,3,13.0,6.0,Ninjas in Pyjamas,Aurora Gaming,finished
+194127,134442,2026-12-03T14:50:37.000+00:00,de_dust2,2,13.0,7.0,Aurora Gaming,Ninjas in Pyjamas,finished
+194128,134442,2026-12-03T13:40:35.000+00:00,de_mirage,1,13.0,9.0,Ninjas in Pyjamas,Aurora Gaming,finished
