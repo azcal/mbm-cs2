@@ -15224,3 +15224,24 @@ id,match_id,begin_at,map_name,number,winner_clan_score,loser_clan_score,winner_c
 194126,134442,2026-12-03T16:00:21.000+00:00,de_nuke,3,13.0,6.0,Ninjas in Pyjamas,Aurora Gaming,finished
 194127,134442,2026-12-03T14:50:37.000+00:00,de_dust2,2,13.0,7.0,Aurora Gaming,Ninjas in Pyjamas,finished
 194128,134442,2026-12-03T13:40:35.000+00:00,de_mirage,1,13.0,9.0,Ninjas in Pyjamas,Aurora Gaming,finished
+194145,134448,2026-12-04T15:16:10.000+00:00,de_dust2,2,13.0,6.0,FURIA,1W,finished
+194146,134448,2026-12-04T14:23:26.000+00:00,de_cache,1,13.0,1.0,FURIA,1W,finished
+194163,134454,2026-12-04T14:22:05.000+00:00,de_dust2,2,13.0,9.0,Aurora Gaming,100 Thieves,finished
+194147,134449,2026-12-04T13:11:53.000+00:00,de_anubis,3,13.0,9.0,FUT ESPORTS,Team Spirit,finished
+194164,134454,2026-12-04T13:06:02.000+00:00,de_nuke,1,13.0,11.0,Aurora Gaming,100 Thieves,finished
+194148,134449,2026-12-04T12:15:37.000+00:00,de_cache,2,13.0,4.0,Team Spirit,FUT ESPORTS,finished
+194165,134455,2026-12-04T11:53:28.000+00:00,de_dust2,3,13.0,11.0,BB TEAM,Astralis,finished
+194149,134449,2026-12-04T11:06:56.000+00:00,de_dust2,1,13.0,8.0,FUT ESPORTS,Team Spirit,finished
+194166,134455,2026-12-04T10:59:34.000+00:00,de_cache,2,13.0,3.0,BB TEAM,Astralis,finished
+194167,134455,2026-12-04T10:06:33.000+00:00,de_mirage,1,13.0,2.0,Astralis,BB TEAM,finished
+194150,134450,2026-12-04T09:41:48.000+00:00,de_cache,3,16.0,12.0,Team Vitality,Natus Vincere,finished
+194160,134453,2026-12-04T09:00:00.000+00:00,de_dust2,2,13.0,7.0,Ninjas in Pyjamas,Team Falcons,finished
+194151,134450,2026-12-04T08:25:46.000+00:00,de_anubis,2,13.0,11.0,Natus Vincere,Team Vitality,finished
+194161,134453,2026-12-04T07:53:10.000+00:00,de_ancient,1,13.0,6.0,Ninjas in Pyjamas,Team Falcons,finished
+194152,134450,2026-12-04T07:10:26.000+00:00,de_inferno,1,13.0,10.0,Team Vitality,Natus Vincere,finished
+194153,134451,2026-12-04T06:45:23.000+00:00,de_dust2,3,13.0,7.0,G2 Esports,Legacy,finished
+194156,134452,2026-12-04T06:04:44.000+00:00,de_dust2,3,13.0,10.0,MOUZ,Nemiga Gaming,finished
+194154,134451,2026-12-04T05:21:29.000+00:00,de_inferno,2,16.0,13.0,G2 Esports,Legacy,finished
+194157,134452,2026-12-04T05:12:01.000+00:00,de_nuke,2,13.0,4.0,Nemiga Gaming,MOUZ,finished
+194155,134451,2026-12-04T04:02:23.000+00:00,de_mirage,1,13.0,11.0,Legacy,G2 Esports,finished
+194158,134452,2026-12-04T04:02:00.000+00:00,de_ancient,1,13.0,11.0,MOUZ,Nemiga Gaming,finished
