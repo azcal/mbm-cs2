@@ -310,6 +310,25 @@ def team_names(ids):
     return dict(zip(t.team_id.astype(int), t.name.astype(str)))
 
 
+def local_day(ts):
+    """Weekday of a match in Alberta time, e.g. 'Sat'.
+
+    Match times here are UTC, and the row's date is the UTC date. A match at 01:00 UTC on a
+    Saturday is played Friday evening in Alberta, so the day shown on Discord is taken from
+    the start time converted to local time, not from the row date. Falls back to the UTC
+    date if the time cannot be read."""
+    try:
+        from zoneinfo import ZoneInfo
+        t = pd.Timestamp(ts)
+        t = t.tz_localize("UTC") if t.tzinfo is None else t
+        return t.tz_convert(ZoneInfo("America/Edmonton")).strftime("%a")
+    except Exception:
+        try:
+            return pd.Timestamp(str(ts)[:10]).strftime("%a")
+        except Exception:
+            return "?"
+
+
 def run():
     m = refresh_matches()
     g = refresh_games(m)
@@ -396,7 +415,8 @@ def run():
         # Bo5 is marked on the row itself, because it is the grand final and it is priced
         # by a head fit on Bo3.
         bd = [(str(r["ts"])[:10],
-               f"{r['team1']} vs {r['team2']}" + ("" if r.get("bo", 3) == 3 else " (Bo5)"),
+               f"{r['team1']} vs {r['team2']}" + ("" if r.get("bo", 3) == 3 else " (Bo5)")
+               + f" ({local_day(r['ts'])})",
                r["team1"] if r["p_team1"] >= .5 else r["team2"],
                max(r["p_team1"], 1 - r["p_team1"]), r["match_id"]) for r in rows]
         wg = max([len(x[1]) for x in bd] + [10]); wp = max([len(x[2]) for x in bd] + [8])
